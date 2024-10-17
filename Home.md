@@ -21,7 +21,6 @@ Le développement et les tests devraient durer environ 4 à 5 mois, suivis de 6 
 
 Pour un MVP de ParkEase à réaliser en seulement 2 semaines, il faut se concentrer sur les fonctionnalités absolument essentielles pour la gestion de base du parking. Voici les ajustements pour un tel MVP rapide :
 
----
 
 ## **10. Produit Minimum Viable (MVP) en 2 Semaines**
 
@@ -62,3 +61,5 @@ Ce MVP en 2 semaines vise à fournir un système ultra-basiques de gestion des p
 1. **Conception et Développement** : 10 jours (répartis sur 2 semaines).
 2. **Test rapide et ajustements** : 2 jours.
 3. **Formation** : 1 heure, formation rapide pour les utilisateurs principaux.
+
+---
