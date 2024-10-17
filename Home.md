@@ -19,4 +19,46 @@ Le système doit être entièrement hors-ligne, fonctionnant sur un seul ordinat
 ## 5. **Délais et Maintenance**
 Le développement et les tests devraient durer environ 4 à 5 mois, suivis de 6 mois de maintenance initiale. Un support technique pourra être prolongé par la suite si nécessaire.
 
-Ce système se veut une solution simple et efficace pour gérer votre parking, avec des fonctionnalités manuelles adaptées à vos besoins opérationnels quotidiens.
+Pour un MVP de ParkEase à réaliser en seulement 2 semaines, il faut se concentrer sur les fonctionnalités absolument essentielles pour la gestion de base du parking. Voici les ajustements pour un tel MVP rapide :
+
+---
+
+## **10. Produit Minimum Viable (MVP) en 2 Semaines**
+
+#### **Objectif :**
+Ce MVP en 2 semaines vise à fournir un système ultra-basiques de gestion des places et des paiements pour lancer ParkEase rapidement, avec un suivi manuel simplifié des places et des transactions. Ce prototype sera centré sur les opérations de base et pourra être amélioré avec des fonctionnalités additionnelles à l’avenir.
+
+#### **Fonctionnalités Essentielles pour le MVP :**
+
+1. **Suivi de l'occupation des places** :
+   - **Affichage manuel des places disponibles et occupées** : Tableau simple pour noter le nombre total de places et leur statut (libre ou occupé).
+   - **Mise à jour rapide de l'occupation** : Permet d’enregistrer manuellement les entrées et sorties pour voir en temps réel les places restantes.
+
+2. **Suivi des Entrées et Sorties** :
+   - **Enregistrement basique des entrées et sorties** : Interface pour saisir la plaque d’immatriculation de chaque véhicule à l’entrée et à la sortie.
+   - **Historique minimal** : Liste des véhicules présents actuellement, sans archivage avancé (système effaçant les entrées après sortie).
+
+3. **Gestion des Paiements** :
+   - **Calcul manuel du tarif de stationnement** : Interface simplifiée pour calculer les frais de stationnement en fonction de la durée (utilisateur entrant les heures d’arrivée et de départ).
+   - **Enregistrement manuel des paiements** : Simple case à cocher une fois le paiement reçu, sans interface de caisse ni rapport financier complexe.
+
+4. **Rapport journalier basique** :
+   - **Récapitulatif simple** : À la fin de la journée, affichage du nombre de véhicules ayant utilisé le parking et le total des paiements reçus.
+  
+#### **Contraintes Techniques pour le MVP en 2 semaines** :
+
+- **Système hors-ligne** : Comme pour la version complète, le MVP fonctionnera sur un seul ordinateur, avec des sauvegardes manuelles si nécessaire.
+- **Interface minimaliste** : Le tableau de bord se limitera aux actions d’enregistrement des places, des véhicules, et des paiements, avec des boutons et des champs pour une saisie rapide.
+- **Pas de sauvegarde avancée** : Le système conservera les données uniquement pour la journée en cours et ne gérera pas d’archivage historique pour le moment.
+
+#### **Avantages du MVP en 2 Semaines** :
+
+- **Déploiement express** : Le système peut être fonctionnel en 2 semaines, couvrant les besoins de gestion immédiats.
+- **Budget minimum** : Ce MVP permettra de rester dans un budget réduit, de l’ordre de **5 000€ à 6 000€**.
+- **Évolutivité** : Le système pourra facilement être complété avec des fonctionnalités supplémentaires après validation des premières semaines de fonctionnement.
+
+#### **Délais et Étapes** :
+
+1. **Conception et Développement** : 10 jours (répartis sur 2 semaines).
+2. **Test rapide et ajustements** : 2 jours.
+3. **Formation** : 1 heure, formation rapide pour les utilisateurs principaux.
