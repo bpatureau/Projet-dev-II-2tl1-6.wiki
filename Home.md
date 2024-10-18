@@ -6,7 +6,7 @@ M. Antoine Stationneur, propriétaire d’un parking à Stationville, a besoin d
 ## 2. **Partie prenante au projet**
 L'équipe de développement 2TL1-6 réalisera ce projet pour Mr. Antoine Stationneur.
 
-## 3. **Objectif du projet**##
+## 3. **Objectif du projet**
 Le but du projet est d'alléger le travail lié à la gestion du parking de Mr Stationneur via une approche technologique.
 
 ## 4. **Profil d'utilisateur**
@@ -20,7 +20,7 @@ L'utilisateur principal de l'application sera Mr Stationneur lui-même.
 - **Rapports et Statistiques** : Génération de rapports sur l’occupation et les finances, avec des graphiques pour les heures de pointe.
 - **Entrée manuelle des données** : En cas de panne, une option pour entrer à la main les données du parking.
 
-## 6. **Exigence non-fonctionnelles**##
+## 6. **Exigence non-fonctionnelles**
 - **Emphase sur la simplicité**: L'utilisateur principal ayant des compétences rudimentaires avec la technologie, l'interface devra aller à l'essentiel rapidement. Le design doit être sobre également.
 
 ## 7. **Contraintes Techniques**
