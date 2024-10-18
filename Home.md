@@ -67,4 +67,6 @@ Ce MVP en 2 semaines vise à fournir un système ultra-basiques de gestion des p
 1. **Conception et Développement** : 10 jours (répartis sur 2 semaines).
 2. **Test rapide et ajustements** : 2 jours.
 
+## Lien des discussion avec le client :
+https://chatgpt.com/share/67125fcd-6820-8009-9784-9e843d15b102
 ---
