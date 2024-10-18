@@ -9,7 +9,7 @@ L'équipe de développement 2TL1-6 réalisera ce projet pour Mr. Antoine Station
 ## 3. **Objectif du projet**##
 Le but du projet est d'alléger le travail lié à la gestion du parking de Mr Stationneur via une approche technologique.
 
-## 4. **Profil d'utilisateur**##
+## 4. **Profil d'utilisateur**
 L'utilisateur principal de l'application sera Mr Stationneur lui-même.
 
 ## 5. **Fonctionnalités Principales**
