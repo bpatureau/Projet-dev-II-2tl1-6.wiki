@@ -3,26 +3,36 @@
 ## 1. **Contexte et Objectifs**
 M. Antoine Stationneur, propriétaire d’un parking à Stationville, a besoin d’un système de gestion qui fonctionne localement sur un seul ordinateur. Ce système doit gérer les places de parking, les entrées/sorties, les paiements, et offrir des statistiques. L’accent est mis sur la simplicité d'utilisation et l'automatisation partielle, le tout sans connexion internet ni matériel supplémentaire.
 
-## 2. **Budget**
-Le budget est estimé entre **15 000€ et 20 000€**, couvrant le développement, la formation et une maintenance initiale.
+## 2. **Partie prenante au projet**
+L'équipe de développement 2TL1-6 réalisera ce projet pour Mr. Antoine Stationneur.
 
-## 3. **Fonctionnalités Principales**
+## 3. **Objectif du projet**##
+Le but du projet est d'alléger le travail lié à la gestion du parking de Mr Stationneur via une approche technologique.
+
+## 4. **Profil d'utilisateur**##
+L'utilisateur principal de l'application sera Mr Stationneur lui-même.
+
+## 5. **Fonctionnalités Principales**
 - **Gestion des places** : Suivi en temps réel des places libres et réservations manuelles.
 - **Suivi des entrées et sorties** : Enregistrement manuel des véhicules, avec suivi des plaques d’immatriculation.
 - **Gestion des paiements** : Calcul automatique des tarifs selon la durée de stationnement, gestion manuelle des paiements (espèces ou cartes via un terminal externe), et réduction pour abonnés.
 - **Sécurité** : Journal d’activité pour surveiller les événements et gérer les abonnés.
 - **Rapports et Statistiques** : Génération de rapports sur l’occupation et les finances, avec des graphiques pour les heures de pointe.
+- **Entrée manuelle des données** : En cas de panne, une option pour entrer à la main les données du parking.
 
-## 4. **Contraintes Techniques**
+## 6. **Exigence non-fonctionnelles**##
+- **Emphase sur la simplicité**: L'utilisateur principal ayant des compétences rudimentaires avec la technologie, l'interface devra aller à l'essentiel rapidement. Le design doit être sobre également.
+
+## 7. **Contraintes Techniques**
 Le système doit être entièrement hors-ligne, fonctionnant sur un seul ordinateur, avec des sauvegardes possibles sur des supports externes. L’interface devra être simple avec des codes couleur pour la gestion visuelle, et les mises à jour du logiciel se feront manuellement.
 
-## 5. **Délais et Maintenance**
+## 8. **Budget**
+Le budget est estimé entre **15 000€ et 20 000€**, couvrant le développement, la formation et une maintenance initiale.
+
+## 9. **Délais et Maintenance**
 Le développement et les tests devraient durer environ 4 à 5 mois, suivis de 6 mois de maintenance initiale. Un support technique pourra être prolongé par la suite si nécessaire.
 
-Pour un MVP de ParkEase à réaliser en seulement 2 semaines, il faut se concentrer sur les fonctionnalités absolument essentielles pour la gestion de base du parking. Voici les ajustements pour un tel MVP rapide :
-
-
-## 6. Produit Minimum Viable (MVP) en 2 Semaines**
+## 10. **Produit Minimum Viable (MVP) en 2 Semaines**
 
 #### **Objectif :**
 Ce MVP en 2 semaines vise à fournir un système ultra-basiques de gestion des places et des paiements pour lancer ParkEase rapidement, avec un suivi manuel simplifié des places et des transactions. Ce prototype sera centré sur les opérations de base et pourra être amélioré avec des fonctionnalités additionnelles à l’avenir.
@@ -50,16 +60,11 @@ Ce MVP en 2 semaines vise à fournir un système ultra-basiques de gestion des p
 - **Interface minimaliste** : Le tableau de bord se limitera aux actions d’enregistrement des places, des véhicules, et des paiements, avec des boutons et des champs pour une saisie rapide.
 - **Pas de sauvegarde avancée** : Le système conservera les données uniquement pour la journée en cours et ne gérera pas d’archivage historique pour le moment.
 
-#### **Avantages du MVP en 2 Semaines** :
 
-- **Déploiement express** : Le système peut être fonctionnel en 2 semaines, couvrant les besoins de gestion immédiats.
-- **Budget minimum** : Ce MVP permettra de rester dans un budget réduit, de l’ordre de **5 000€ à 6 000€**.
-- **Évolutivité** : Le système pourra facilement être complété avec des fonctionnalités supplémentaires après validation des premières semaines de fonctionnement.
 
 #### **Délais et Étapes** :
 
 1. **Conception et Développement** : 10 jours (répartis sur 2 semaines).
 2. **Test rapide et ajustements** : 2 jours.
-3. **Formation** : 1 heure, formation rapide pour les utilisateurs principaux.
 
 ---
