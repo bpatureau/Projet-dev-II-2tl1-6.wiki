@@ -13,60 +13,57 @@ Le but du projet est d'alléger le travail lié à la gestion du parking de Mr S
 L'utilisateur principal de l'application sera Mr Stationneur lui-même.
 
 ## 5. **Fonctionnalités Principales**
-- **Gestion des places** : Suivi en temps réel des places libres et réservations manuelles.
-- **Suivi des entrées et sorties** : Enregistrement manuel des véhicules, avec suivi des plaques d’immatriculation.
-- **Gestion des paiements** : Calcul automatique des tarifs selon la durée de stationnement, gestion manuelle des paiements (espèces ou cartes via un terminal externe), et réduction pour abonnés.
-- **Sécurité** : Journal d’activité pour surveiller les événements et gérer les abonnés.
-- **Rapports et Statistiques** : Génération de rapports sur l’occupation et les finances, avec des graphiques pour les heures de pointe.
-- **Entrée manuelle des données** : En cas de panne, une option pour entrer à la main les données du parking.
+### Gestion des places :
+- Attribution manuelle des places aux véhicules avec la plaque d'immatriculation de la voiture.
+- Possibilité de définir des types de places (par exemple pour les réservés aux abonnés).
+- Alertes lorsque le parking est presque plein.
+### Gestion des entrées et sorties :
+- Enregistrement manuel des entrées et sorties des véhicules via les plaques d'immatriculation.
+- Calcul automatique de la durée de stationnement.
+### Gestion des paiements : 
+- Définition de tarifs variables en fonction de la durée de stationnement.
+- Prise en charge de différents modes de paiement (espèces, cartes, paiement en ligne).
+- Édition de reçus et de factures.
+### Gestion des abonnés :
+- Création et gestion de profils abonnés.
+- Réduction automatique : Les abonnés bénéficient d'une réduction automatique appliquée à leurs frais de stationnement. Cela permet une gestion simplifiée pour les clients réguliers
+- Attribution de places réservées.
+- Suivi des abonnements et des paiements associés.
+### Gestion des incidents :
+- La possibilité de mettre à jour le logiciel via une clé USB simplifie la maintenance et réduit la dépendance à une connexion internet.
+- Génération automatique de rapports détaillés sur l'occupation du parking, les entrées/sorties, les paiements et les recettes.
 
-## 6. **Exigence non-fonctionnelles**
-- **Emphase sur la simplicité**: L'utilisateur principal ayant des compétences rudimentaires avec la technologie, l'interface devra aller à l'essentiel rapidement. Le design doit être sobre également.
+## 6. Interface utilisateur : 
+- L'interface doit être intuitive et facile à prendre en main, même pour les utilisateurs peu expérimentés en informatique.
+- Affichage en temps réel du nombre de places disponibles.
+- Vue d'ensemble des véhicules en cours de stationnement (plaque d'immatriculation, durée de stationnement, etc.).
+- Résumé des paiements en attente et des recettes du jour.
+- Visualisation graphique du plan du parking pour une localisation facile des places.
+- Privilégier une interface épurée, avec des couleurs neutres et une organisation claire des éléments.
 
 ## 7. **Contraintes Techniques**
-Le système doit être entièrement hors-ligne, fonctionnant sur un seul ordinateur, avec des sauvegardes possibles sur des supports externes. L’interface devra être simple avec des codes couleur pour la gestion visuelle, et les mises à jour du logiciel se feront manuellement.
+Le système doit être entièrement hors-ligne, fonctionnant sur un seul ordinateur, avec des sauvegardes possibles sur des supports externes. Les mises à jour du logiciel se feront manuellement.
 
 ## 8. **Budget**
 Le budget est estimé entre **15 000€ et 20 000€**, couvrant le développement, la formation et une maintenance initiale.
 
-## 9. **Délais et Maintenance**
-Le développement et les tests devraient durer environ 4 à 5 mois, suivis de 6 mois de maintenance initiale. Un support technique pourra être prolongé par la suite si nécessaire.
+## 9. **Planning**
+- **08/11/2024 : Démonstration du MVP au client.**
+- **13/12/2024 : Démonstration produit finale au client et mise en production.**
 
-## 10. **Produit Minimum Viable (MVP) en 2 Semaines**
-
-#### **Objectif :**
-Ce MVP en 2 semaines vise à fournir un système ultra-basiques de gestion des places et des paiements pour lancer ParkEase rapidement, avec un suivi manuel simplifié des places et des transactions. Ce prototype sera centré sur les opérations de base et pourra être amélioré avec des fonctionnalités additionnelles à l’avenir.
-
-#### **Fonctionnalités Essentielles pour le MVP :**
-
-1. **Suivi de l'occupation des places** :
-   - **Affichage manuel des places disponibles et occupées** : Tableau simple pour noter le nombre total de places et leur statut (libre ou occupé).
-   - **Mise à jour rapide de l'occupation** : Permet d’enregistrer manuellement les entrées et sorties pour voir en temps réel les places restantes.
-
-2. **Suivi des Entrées et Sorties** :
-   - **Enregistrement basique des entrées et sorties** : Interface pour saisir la plaque d’immatriculation de chaque véhicule à l’entrée et à la sortie.
-   - **Historique minimal** : Liste des véhicules présents actuellement, sans archivage avancé (système effaçant les entrées après sortie).
-
-3. **Gestion des Paiements** :
-   - **Calcul manuel du tarif de stationnement** : Interface simplifiée pour calculer les frais de stationnement en fonction de la durée (utilisateur entrant les heures d’arrivée et de départ).
-   - **Enregistrement manuel des paiements** : Simple case à cocher une fois le paiement reçu, sans interface de caisse ni rapport financier complexe.
-
-4. **Rapport journalier basique** :
-   - **Récapitulatif simple** : À la fin de la journée, affichage du nombre de véhicules ayant utilisé le parking et le total des paiements reçus.
-  
-#### **Contraintes Techniques pour le MVP en 2 semaines** :
-
-- **Système hors-ligne** : Comme pour la version complète, le MVP fonctionnera sur un seul ordinateur, avec des sauvegardes manuelles si nécessaire.
-- **Interface minimaliste** : Le tableau de bord se limitera aux actions d’enregistrement des places, des véhicules, et des paiements, avec des boutons et des champs pour une saisie rapide.
-- **Pas de sauvegarde avancée** : Le système conservera les données uniquement pour la journée en cours et ne gérera pas d’archivage historique pour le moment.
-
-
-
-#### **Délais et Étapes** :
-
-1. **Conception et Développement** : 10 jours (répartis sur 2 semaines).
-2. **Test rapide et ajustements** : 2 jours.
-
-## Lien des discussion avec le client :
-https://chatgpt.com/share/67125fcd-6820-8009-9784-9e843d15b102
+## 10. Produit Minimum Viable (MVP)
+### Fonctionnalités clés :
+- **Saisie manuelle des entrées et sorties** : 
+  * Enregistrement des plaques d'immatriculation des véhicules.
+  * Indication de l'heure d'entrée et de sortie.
+- **Affichage en temps réel des places disponibles** : 
+  * Comptage des places occupées et libres.
+- **Calcul automatique de la durée de stationnement et du tarif** : 
+  * Détermination de la durée de stationnement basée sur les heures d'entrée et de sortie.
+  * Application d'un tarif en fonction de la durée.
+### Interface utilisateur envisagée :
+- **Tableau simple** : Une interface basique sous forme de tableau pourrait suffire en première approche.
+- **Informations essentielles** : Chaque ligne du tableau pourrait contenir la plaque d'immatriculation, l'heure d'entrée, l'heure de sortie, la durée de stationnement et le montant à payer.
+## Lien des discussions avec le client :
+https://chatgpt.com/share/672c2f0f-52d0-800e-bb90-1e65fc63d9c5
 ---
