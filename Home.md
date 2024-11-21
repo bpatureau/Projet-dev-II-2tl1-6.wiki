@@ -15,7 +15,6 @@ L'utilisateur principal de l'application sera Mr Stationneur lui-même.
 ## 5. **Fonctionnalités Principales**
 ### Gestion des places :
 - Le rez-de-chaussée sera composé de 30 places de parking pour les motos et de 20 places de parking pour les voitures. Les étages 1 à 4 se composent de 50 places de parking pour voitures par étage.
-- Attribution manuelle des places aux véhicules avec la plaque d'immatriculation de la voiture/moto.
 - Chaque place de parking est définie par une couleur afin de mieux les distinguer. 
   * Les voitures :
     * libre : vert
@@ -25,10 +24,14 @@ L'utilisateur principal de l'application sera Mr Stationneur lui-même.
     * libre : vert foncé
     * occupé : rouge foncé
     * réservé aux abonnés : bleu foncé
-- Alertes lorsque le parking est presque plein et Affichage à l'écran : Parkings occupés / Parkings total
+- Une place est attribuée à une voiture en cliquant sur une place libre et en saisissant le numéro d'immatriculation de la voiture/moto.
+- Alertes lorsque le parking est presque plein.
+- Affichage à l'écran : Parkings occupés / Parkings total
 
 ### Gestion des entrées et sorties :
 - Enregistrement manuel des entrées et sorties des véhicules via les plaques d'immatriculation.
+- Lorsqu'un véhicule arrive, le travailleur doit chercher une place de parking libre (verte), la sélectionner et inscrire le numéro d'immatriculation du client.
+- Dès qu'un véhicule sort, il est possible de trouver et de sélectionner la place de parking occupée (rouge) à l'aide du numéro d'immatriculation. On choisit de quitter le parking.
 - Calcul automatique de la durée de stationnement.
 
 ### Gestion des paiements :
@@ -50,7 +53,7 @@ L'utilisateur principal de l'application sera Mr Stationneur lui-même.
 - Abo pour les voitures : 
   * 90€ / mois
   * 950€ / an
-- Le client a son parking privée et ne doit plus payer tous les jours en sortant.
+- Le client a son parking privée et ne doit plus payer en sortant.
 
 ### Gestion des incidents :
 - La possibilité de mettre à jour le logiciel via une clé USB simplifie la maintenance et réduit la dépendance à une connexion internet.
