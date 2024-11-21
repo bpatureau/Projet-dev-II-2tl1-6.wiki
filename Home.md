@@ -14,8 +14,17 @@ L'utilisateur principal de l'application sera Mr Stationneur lui-même.
 
 ## 5. **Fonctionnalités Principales**
 ### Gestion des places :
-- Attribution manuelle des places aux véhicules avec la plaque d'immatriculation de la voiture.
-- Possibilité de définir des types de places (par exemple pour les réservés aux abonnés).
+- Le rez-de-chaussée sera composé de 30 places de parking pour les motos et de 20 places de parking pour les voitures. Les étages 1 à 4 se composent de 50 places de parking pour voitures par étage.
+- Attribution manuelle des places aux véhicules avec la plaque d'immatriculation de la voiture/moto.
+- Chaque place de parking est définie par une couleur afin de mieux les distinguer. 
+* * Les voitures :
+* * * libre : vert
+* * * occupées : rouge
+* * * réservé aux abonnés : bleu
+* * motos :
+* * * libre : vert foncé
+* * * occupé : rouge foncé
+* * * réservé aux abonnés : bleu foncé
 - Alertes lorsque le parking est presque plein.
 ### Gestion des entrées et sorties :
 - Enregistrement manuel des entrées et sorties des véhicules via les plaques d'immatriculation.
