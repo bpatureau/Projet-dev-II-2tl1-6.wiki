@@ -19,25 +19,39 @@ L'utilisateur principal de l'application sera Mr Stationneur lui-même.
 - Chaque place de parking est définie par une couleur afin de mieux les distinguer. 
   * Les voitures :
     * libre : vert
-* * * occupées : rouge
-* * * réservé aux abonnés : bleu
-* * motos :
-* * * libre : vert foncé
-* * * occupé : rouge foncé
-* * * réservé aux abonnés : bleu foncé
-- Alertes lorsque le parking est presque plein.
+    * occupées : rouge
+    * réservé aux abonnés : bleu
+  * motos :
+    * libre : vert foncé
+    * occupé : rouge foncé
+    * réservé aux abonnés : bleu foncé
+- Alertes lorsque le parking est presque plein et Affichage à l'écran : Parkings occupés / Parkings total
+
 ### Gestion des entrées et sorties :
 - Enregistrement manuel des entrées et sorties des véhicules via les plaques d'immatriculation.
 - Calcul automatique de la durée de stationnement.
-### Gestion des paiements : 
-- Définition de tarifs variables en fonction de la durée de stationnement.
+
+### Gestion des paiements :
+- Tarif pour les motos :
+  * 1,50€ / heure
+  * max. 5€ / jour
+- Tarif pour les voitures :
+  * 2€ pour la première heure
+  * 1,50€ / heure supplémentaire
+- La somme que le client doit payer est calculée automatiquement en fonction des tarifs et de la durée de son séjour à la sortie.
 - Prise en charge de différents modes de paiement (espèces, cartes, paiement en ligne).
 - Édition de reçus et de factures.
+
 ### Gestion des abonnés :
-- Création et gestion de profils abonnés.
-- Réduction automatique : Les abonnés bénéficient d'une réduction automatique appliquée à leurs frais de stationnement. Cela permet une gestion simplifiée pour les clients réguliers
-- Attribution de places réservées.
-- Suivi des abonnements et des paiements associés.
+- Création et gestion de profils abonnés. Le client doit donner son nom, prénom, email, numéro de plaque et quel abonnement il souhaite avoir. La date d'expiration de l'abonnement et une place privée est calculée et enregistrée automatiquement. Suivi des abonnements et des paiements associés.
+- Abo pour les motos : 
+  * 50€ / mois
+  * 500€ / an
+- Abo pour les voitures : 
+  * 90€ / mois
+  * 950€ / an
+- Le client a son parking privée et ne doit plus payer tous les jours en sortant.
+
 ### Gestion des incidents :
 - La possibilité de mettre à jour le logiciel via une clé USB simplifie la maintenance et réduit la dépendance à une connexion internet.
 - Génération automatique de rapports détaillés sur l'occupation du parking, les entrées/sorties, les paiements et les recettes.
