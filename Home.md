@@ -46,6 +46,7 @@ L'utilisateur principal de l'application sera Mr Stationneur lui-même.
 - La somme que le client doit payer est calculée automatiquement en fonction des tarifs et de la durée de son séjour à la sortie.
 - Prise en charge de différents modes de paiement (espèces, cartes, paiement en ligne).
 - Édition de reçus et de factures.
+- Si un abonnement expire, le client est retiré de la liste des abonnés. Le client perd ses avantages et est traité comme un client normal.
 
 ### Gestion des abonnés :
 - Création et gestion de profils abonnés. Le client doit donner son nom, prénom, email, numéro de plaque et quel abonnement il souhaite avoir. La date d'expiration de l'abonnement et une place privée est calculée et enregistrée automatiquement. Suivi des abonnements et des paiements associés.
@@ -61,6 +62,7 @@ L'utilisateur principal de l'application sera Mr Stationneur lui-même.
 ### Gestion des incidents :
 - La possibilité de mettre à jour le logiciel via une clé USB simplifie la maintenance et réduit la dépendance à une connexion internet.
 - Génération automatique de rapports détaillés sur l'occupation du parking, les entrées/sorties, les paiements et les recettes.
+- Si un client stationne plus de 30 jours dans son parking, une notification est faite. Celui-ci ne sert toutefois qu'à une information et doit être traité en personne.
 
 ## 6. Interface utilisateur : 
 - L'interface doit être intuitive et facile à prendre en main, même pour les utilisateurs peu expérimentés en informatique.
