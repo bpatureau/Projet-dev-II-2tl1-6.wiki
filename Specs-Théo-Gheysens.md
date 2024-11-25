@@ -1,6 +1,7 @@
-def manage_parking(parking, vehicles):/n
+```python
+def manage_parking(parking, vehicles):
 """
-    pré:
+    pre:
         parking: liste d'objet
         vehicule: est un objet
     post:permet d'ajouter, de retirer, de prendre les infos du parkings ou afficher la répartion des palces sur les différents étages.
