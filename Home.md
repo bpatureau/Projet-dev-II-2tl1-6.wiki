@@ -41,6 +41,8 @@ L'utilisateur principal de l'application sera Mr Stationneur lui-même.
 - Tarif pour les voitures :
   * 2€ pour la première heure
   * 1,50€ / heure supplémentaire
+    * max. 15€ / jour
+- Si un client reste plusieurs jours, la formule de facturation est relancée chaque jour. Par exemple, pour une voiture : 2 jours et 5 heures = 15€ (1er jour) + 15€ (2e jour) + 2€ (1ère heure) + 4 x 1,50€ (heures restantes) = 38€.
 - La somme que le client doit payer est calculée automatiquement en fonction des tarifs et de la durée de son séjour à la sortie.
 - Prise en charge de différents modes de paiement (espèces, cartes, paiement en ligne).
 - Édition de reçus et de factures.
@@ -54,6 +56,7 @@ L'utilisateur principal de l'application sera Mr Stationneur lui-même.
   * 90€ / mois
   * 950€ / an
 - Le client a son parking privée et ne doit plus payer en sortant.
+- Si un client abonné entre dans le parking avant l’expiration de son abonnement, mais sort après que son abonnement a expiré, le client doit alors payer pour la période où il n'avait plus d'abonnement.
 
 ### Gestion des incidents :
 - La possibilité de mettre à jour le logiciel via une clé USB simplifie la maintenance et réduit la dépendance à une connexion internet.
