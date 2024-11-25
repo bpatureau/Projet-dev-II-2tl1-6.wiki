@@ -1,4 +1,4 @@
-def manage_parking(parking, vehicles):
+def manage_parking(parking, vehicles):/n
 """
     pré:
         parking: liste d'objet
