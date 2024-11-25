@@ -97,4 +97,5 @@ Le budget est estimé entre **15 000€ et 20 000€**, couvrant le développeme
 - **Informations essentielles** : Chaque ligne du tableau pourrait contenir la plaque d'immatriculation, l'heure d'entrée, l'heure de sortie, la durée de stationnement et le montant à payer.
 ## Lien des discussions avec le client :
 https://chatgpt.com/share/672c2f0f-52d0-800e-bb90-1e65fc63d9c5
+https://chatgpt.com/share/6744bd3c-5488-8000-a11e-740aa88e00a2
 ---
