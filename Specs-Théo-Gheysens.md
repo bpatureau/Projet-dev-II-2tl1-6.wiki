@@ -29,3 +29,7 @@ def calc_sub_time(self, sub_time):
         sub_time est un entier qui indique une durée en mois
     post:retourne un tuple composé du dernier abonnement et de sa date de fin
 """
+
+https://github.com/bpatureau/Projet-dev-II-2tl1-6/blob/master/main.py
+https://github.com/bpatureau/Projet-dev-II-2tl1-6/blob/master/parking.py
+https://github.com/bpatureau/Projet-dev-II-2tl1-6/blob/master/vehicle.py
