@@ -8,10 +8,24 @@
 def init():
     """
     initialise les variables du programme
+    pre:
+        le fichier data.pickle contenant les informations du parking, des véhicules et des clients,
+        ce fichier est à utiliser avec la librairie 'pickle'
     post:
-        :return parking: l'objet Parking
-        :return vehicles: un set avec tout les objets Vehicle
-        :return owners: un set avec tout les objets Owner
+        le fichier data.pickle est maintenant vide (les données ont été placé dans la variable parking)
+
+        :return parking: l'objet Parking contenant les places de parking, les informations sur les véhicules abonnés
+                         les véhicules se trouvant dans le parking et les clients
+        :return vehicles: un set avec tout les objets Vehicle se trouvant dans le parking et les véhicules abonnés
+                pour les véhicules abonnés, il vérifie si l'abonnement d'un véhicule est encore valide et
+                le désabonne si ce n'est plus le cas mais le garde en mémoire pendant 1 mois
+                si l'abonnement est expiré depuis plus d'un mois, le véhicule est supprimé de la liste des abonnés
+        :return owners: un set avec tout les propriétaires d'un véhicule abonné
+    raise:
+        FileNotFoundError si le nom du fichier n'est pas correct
+        ou si le fichier n'existe pas
+
+        EOFError si le fichier pickle est vide
     """
     with open("data.pickle", "rb") as datafile:
         parking = pickle.load(datafile)
@@ -36,24 +50,30 @@ def init():
 ```py
 def reset_parking():
     """
-    fait un reset du parking (utile lorsqu'on implémante des nouveautées et qu'on a besoin de mettre l'objet parking à jours)
-    pre:
+    fait un reset du parking si le fichier data.pickle est vide
+    pre: /
+    post:
         nbr_spot: Entier positif non-nul, nombres de places de parking
         price: Réel positif non-nulLe, tarif à l'heure
         nbr_floor: Entier positif non-nul, nombres d'étages (rez-de-chaussé compris)
-    post:
         sauvegarde le nouvelle objet parking dans le fichier data.pickle
         :return: le nouvelle objet parking
+    raise:
+        ValueError si les données encoder ne sont pas des entiers positif
     """
     try:
         nbr_spot = int(input("Nombres de places de parking : "))
+        assert nbr_spot > 0
         price = float(input("tarif : "))
+        assert price > 0
         nbr_floor = int(input("Nombres d'étages (rez-de-chaussé compris) : "))
-    except TypeError:
-        print("Veuillez entrer des nombres entiers")
+        assert nbr_floor > 0
+    except ValueError:
+        raise ValueError("Veuillez entrer des nombres entiers")
+    except AssertionError:
+        raise ValueError("Veuillez entrer des nombres positifs")
     else:
         new_parking = Parking(nbr_spot, price, nbr_floor)
-        new_parking.print_parking()
         with open("data.pickle", "wb") as f:
             pickle.dump(new_parking, f, protocol=pickle.HIGHEST_PROTOCOL)
         return new_parking
@@ -90,11 +110,10 @@ def reset_parking():
         post:
             affiche la plaque du véhicule, la date et l'heure de l'ajout et le nombre de places libres restantes
         raise:
-            si le véhicule est déjà dans le parking, affiche l'erreur et return None
+            si le véhicule est déjà dans le parking, lance KeyError
         """
         if vehicle in self.vehicles:
-            print("le véhicule est déjà dans le parking")
-            return None
+            raise KeyError(f"Le véhicule immatriculé {vehicle.license_plate} est déjà dans le parking.")
         self.vehicles.append(vehicle)
         self.nbr_parking_spot_free -= 1
         vehicle.start_time = datetime.now()
@@ -117,6 +136,8 @@ def reset_parking():
         raise:
             si le véhicule ne se trouve pas dans le parking, une erreur ValueError se produit
         """
+        if vehicle not in vehicles:
+            raise KeyError("Le véhicule ne se trouve pas dans le parking")
         now = datetime.now()
         self.vehicles.remove(vehicle)
         if vehicle.still_subscribed():
